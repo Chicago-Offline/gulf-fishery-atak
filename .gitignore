@@ -3,3 +3,4 @@ sources/gulf-regs/_raw/
 __pycache__/
 *.pyc
 .DS_Store
+dist/
