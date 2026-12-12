@@ -1,0 +1,301 @@
+{
+ "closures": {
+  "layers": [
+   {
+    "id": 1,
+    "label": "Gulf Hogfish Management Area",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 84951
+   },
+   {
+    "id": 2,
+    "label": "King Mackerel Winter",
+    "features": 5,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 138384
+   },
+   {
+    "id": 3,
+    "label": "King Mackerel Summer",
+    "features": 4,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 138379
+   },
+   {
+    "id": 4,
+    "label": "Shallow Water Grouper Seasonal Closure",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 7430
+   },
+   {
+    "id": 5,
+    "label": "Shallow Water Grouper Seasonal Open Area",
+    "features": 2,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 78926
+   },
+   {
+    "id": 6,
+    "label": "Shrimp / Stone Crab Separation Zone",
+    "features": 5,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 60
+   },
+   {
+    "id": 7,
+    "label": "Spanish Mackerel Gulf",
+    "features": 3,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 219136
+   },
+   {
+    "id": 8,
+    "label": "Southwest Florida Seasonal Trawl Closure",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 2102
+   },
+   {
+    "id": 9,
+    "label": "Texas Closure",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 422
+   },
+   {
+    "id": 10,
+    "label": "Reef Fish Stressed Area",
+    "features": 3,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 75010
+   },
+   {
+    "id": 11,
+    "label": "Tortugas Shrimp Sanctuary",
+    "features": 5,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 717
+   },
+   {
+    "id": 12,
+    "label": "Reef Fish Longline and Buoy Gear Restricted Area",
+    "features": 2,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 85137
+   },
+   {
+    "id": 13,
+    "label": "Reef Fish Bottom Longline Seasonal Prohibition",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 244
+   },
+   {
+    "id": 14,
+    "label": "Gulf Shrimp Closure for Red Snapper",
+    "features": 3,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 357
+   }
+  ],
+  "features": 37,
+  "vertices": 831255,
+  "bbox": [
+   -97.2115,
+   23.8179,
+   -67.3212,
+   41.2361
+  ]
+ },
+ "fma": {
+  "layers": [
+   {
+    "id": 16,
+    "label": "Alabama Special Management Zone",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 5
+   },
+   {
+    "id": 17,
+    "label": "East Flower Garden Banks",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 5
+   },
+   {
+    "id": 18,
+    "label": "Florida Middle Grounds",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 6
+   },
+   {
+    "id": 19,
+    "label": "Madison-Swanson",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 5
+   },
+   {
+    "id": 20,
+    "label": "McGrail Bank",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 5
+   },
+   {
+    "id": 21,
+    "label": "Pulley Ridge",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 6
+   },
+   {
+    "id": 22,
+    "label": "Steamboat Lumps",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 5
+   },
+   {
+    "id": 23,
+    "label": "Stetson Bank",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 5
+   },
+   {
+    "id": 24,
+    "label": "Tortugas",
+    "features": 2,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 62
+   },
+   {
+    "id": 25,
+    "label": "The Edges",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 5
+   },
+   {
+    "id": 26,
+    "label": "West Flower Garden Banks",
+    "features": 1,
+    "null_geom": 0,
+    "geomcollection": 0,
+    "types": [
+     "Polygon"
+    ],
+    "vertices": 5
+   }
+  ],
+  "features": 12,
+  "vertices": 114,
+  "bbox": [
+   -94.3101,
+   24.3,
+   -83.0006,
+   30.0433
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+# 34 MB unsimplified pull - regenerate with scripts/fetch_gmfmc.py
+sources/gulf-regs/_raw/
+__pycache__/
+*.pyc
+.DS_Store
